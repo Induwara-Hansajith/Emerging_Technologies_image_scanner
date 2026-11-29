@@ -1,0 +1,15 @@
+﻿# Visual Studio / C# build & cache folders
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Python virtual environment & cache
+1_Python_AI_Model/venv/
+__pycache__/
+*.pyc
+
+# Large datasets & intermediate PyTorch checkpoints
+1_Python_AI_Model/dataset/
+*.pth
